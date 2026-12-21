@@ -1,5 +1,5 @@
-import createMask, { type FactoryArg, type FactoryReturnMasked } from './factory';
-import IMask from '../core/holder';
+import createMask, { type FactoryArg, type FactoryReturnMasked } from './factory.js';
+import IMask from '../core/holder.js';
 
 
 /** Mask pipe source and destination types */

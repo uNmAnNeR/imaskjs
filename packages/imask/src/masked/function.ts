@@ -1,5 +1,5 @@
-import Masked, { type MaskedOptions } from './base';
-import IMask from '../core/holder';
+import Masked, { type MaskedOptions } from './base.js';
+import IMask from '../core/holder.js';
 
 
 export

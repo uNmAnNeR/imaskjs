@@ -1,4 +1,4 @@
-import { type Selection } from '../core/utils';
+import { type Selection } from '../core/utils.js';
 
 
 export

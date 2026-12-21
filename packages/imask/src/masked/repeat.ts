@@ -1,9 +1,9 @@
-import ChangeDetails from '../core/change-details';
-import IMask from '../core/holder';
-import { type AppendFlags } from './base';
-import createMask, { type FactoryArg, normalizeOpts, type ExtendFactoryArgOptions, type UpdateOpts } from './factory';
-import MaskedPattern, { type BlockExtraOptions, type MaskedPatternOptions, type MaskedPatternState } from './pattern';
-import type PatternBlock from './pattern/block';
+import ChangeDetails from '../core/change-details.js';
+import IMask from '../core/holder.js';
+import { type AppendFlags } from './base.js';
+import createMask, { type FactoryArg, normalizeOpts, type ExtendFactoryArgOptions, type UpdateOpts } from './factory.js';
+import MaskedPattern, { type BlockExtraOptions, type MaskedPatternOptions, type MaskedPatternState } from './pattern.js';
+import type PatternBlock from './pattern/block.js';
 
 
 export

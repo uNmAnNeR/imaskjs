@@ -1,9 +1,9 @@
-import { escapeRegExp, type Direction, DIRECTION } from '../core/utils';
-import ChangeDetails from '../core/change-details';
-import { type TailDetails } from '../core/tail-details';
+import { escapeRegExp, type Direction, DIRECTION } from '../core/utils.js';
+import ChangeDetails from '../core/change-details.js';
+import { type TailDetails } from '../core/tail-details.js';
 
-import Masked, { type MaskedOptions, type ExtractFlags, type AppendFlags } from './base';
-import IMask from '../core/holder';
+import Masked, { type MaskedOptions, type ExtractFlags, type AppendFlags } from './base.js';
+import IMask from '../core/holder.js';
 
 
 export

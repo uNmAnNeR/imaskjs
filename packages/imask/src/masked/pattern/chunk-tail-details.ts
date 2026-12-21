@@ -1,9 +1,9 @@
-import type { TailDetails, AppendTail } from '../../core/tail-details';
-import ChangeDetails from '../../core/change-details';
-import { isString } from '../../core/utils';
-import ContinuousTailDetails from '../../core/continuous-tail-details';
-import IMask from '../../core/holder';
-import type MaskedPattern from '../pattern';
+import type { TailDetails, AppendTail } from '../../core/tail-details.js';
+import ChangeDetails from '../../core/change-details.js';
+import { isString } from '../../core/utils.js';
+import ContinuousTailDetails from '../../core/continuous-tail-details.js';
+import IMask from '../../core/holder.js';
+import type MaskedPattern from '../pattern.js';
 
 
 export

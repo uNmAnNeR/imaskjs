@@ -1,5 +1,5 @@
-import type { AppendFlags } from '../masked/base';
-import type ChangeDetails from './change-details';
+import type { AppendFlags } from '../masked/base.js';
+import type ChangeDetails from './change-details.js';
 
 
 export

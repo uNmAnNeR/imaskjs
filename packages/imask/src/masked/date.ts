@@ -1,10 +1,10 @@
-import MaskedPattern, { type MaskedPatternOptions } from './pattern';
-import { type MaskedRangeOptions } from './range';
-import MaskedRange from './range';
-import IMask from '../core/holder';
-import type Masked from './base';
-import { type AppendFlags } from './base';
-import { isString } from '../core/utils';
+import MaskedPattern, { type MaskedPatternOptions } from './pattern.js';
+import { type MaskedRangeOptions } from './range.js';
+import MaskedRange from './range.js';
+import IMask from '../core/holder.js';
+import type Masked from './base.js';
+import { type AppendFlags } from './base.js';
+import { isString } from '../core/utils.js';
 
 
 export

@@ -1,15 +1,15 @@
-import ChangeDetails from '../core/change-details';
-import IMask from '../core/holder';
-import { type TailDetails } from '../core/tail-details';
-import { DIRECTION, type Direction } from '../core/utils';
-import Masked, { type AppendFlags, type ExtractFlags, type MaskedOptions, type MaskedState } from './base';
-import createMask, { type FactoryArg, normalizeOpts, type ExtendFactoryArgOptions, NormalizedOpts } from './factory';
-import type PatternBlock from './pattern/block';
-import ChunksTailDetails from './pattern/chunk-tail-details';
-import PatternCursor from './pattern/cursor';
-import PatternFixedDefinition from './pattern/fixed-definition';
-import PatternInputDefinition from './pattern/input-definition';
-import './regexp'; // support for default definitions which are regexp's
+import ChangeDetails from '../core/change-details.js';
+import IMask from '../core/holder.js';
+import { type TailDetails } from '../core/tail-details.js';
+import { DIRECTION, type Direction } from '../core/utils.js';
+import Masked, { type AppendFlags, type ExtractFlags, type MaskedOptions, type MaskedState } from './base.js';
+import createMask, { type FactoryArg, normalizeOpts, type ExtendFactoryArgOptions, NormalizedOpts } from './factory.js';
+import type PatternBlock from './pattern/block.js';
+import ChunksTailDetails from './pattern/chunk-tail-details.js';
+import PatternCursor from './pattern/cursor.js';
+import PatternFixedDefinition from './pattern/fixed-definition.js';
+import PatternInputDefinition from './pattern/input-definition.js';
+import './regexp.js'; // support for default definitions which are regexp's
 
 
 export

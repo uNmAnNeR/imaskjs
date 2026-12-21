@@ -1,25 +1,25 @@
-import { isString, pick, isObject } from '../core/utils';
-import type Masked from './base';
-import { type MaskedOptions } from './base';
-import IMask from '../core/holder';
+import { isString, pick, isObject } from '../core/utils.js';
+import type Masked from './base.js';
+import { type MaskedOptions } from './base.js';
+import IMask from '../core/holder.js';
 
-import type MaskedRegExp from './regexp';
-import type MaskedPattern from './pattern';
-import type MaskedFunction from './function';
-import type MaskedDate from './date';
-import type MaskedNumber from './number';
-import type MaskedDynamic from './dynamic';
-import type MaskedRange from './range';
-import type MaskedEnum from './enum';
+import type MaskedRegExp from './regexp.js';
+import type MaskedPattern from './pattern.js';
+import type MaskedFunction from './function.js';
+import type MaskedDate from './date.js';
+import type MaskedNumber from './number.js';
+import type MaskedDynamic from './dynamic.js';
+import type MaskedRange from './range.js';
+import type MaskedEnum from './enum.js';
 
-import { type MaskedEnumOptions } from './enum';
-import { type MaskedRangeOptions } from './range';
-import { type MaskedDynamicOptions } from './dynamic';
-import { type MaskedPatternOptions } from './pattern';
-import { type MaskedNumberOptions } from './number';
-import { type MaskedRegExpOptions } from './regexp';
-import { type MaskedFunctionOptions } from './function';
-import { type MaskedDateOptions } from './date';
+import { type MaskedEnumOptions } from './enum.js';
+import { type MaskedRangeOptions } from './range.js';
+import { type MaskedDynamicOptions } from './dynamic.js';
+import { type MaskedPatternOptions } from './pattern.js';
+import { type MaskedNumberOptions } from './number.js';
+import { type MaskedRegExpOptions } from './regexp.js';
+import { type MaskedFunctionOptions } from './function.js';
+import { type MaskedDateOptions } from './date.js';
 
 type MaskedDateFactoryOptions = Omit<MaskedDateOptions, 'mask'> & { mask: DateConstructor };
 

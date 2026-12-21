@@ -1,4 +1,4 @@
-import IMask from "./holder";
+import IMask from "./holder.js";
 
 
 export

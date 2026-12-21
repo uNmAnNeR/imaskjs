@@ -1,5 +1,5 @@
-import type { TailDetails, AppendTail } from './tail-details';
-import type ChangeDetails from './change-details';
+import type { TailDetails, AppendTail } from './tail-details.js';
+import type ChangeDetails from './change-details.js';
 
 
 type ContinuousTailState = Pick<ContinuousTailDetails,

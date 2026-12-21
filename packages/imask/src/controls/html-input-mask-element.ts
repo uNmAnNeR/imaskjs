@@ -1,5 +1,5 @@
-import HTMLMaskElement from './html-mask-element';
-import IMask from '../core/holder';
+import HTMLMaskElement from './html-mask-element.js';
+import IMask from '../core/holder.js';
 
 export
 type InputElement = HTMLTextAreaElement | HTMLInputElement;

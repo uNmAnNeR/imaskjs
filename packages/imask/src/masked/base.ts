@@ -1,8 +1,8 @@
-import ChangeDetails from '../core/change-details';
-import ContinuousTailDetails from '../core/continuous-tail-details';
-import { type Direction, DIRECTION, isString, forceDirection, objectIncludes } from '../core/utils';
-import { type TailDetails } from '../core/tail-details';
-import IMask from '../core/holder';
+import ChangeDetails from '../core/change-details.js';
+import ContinuousTailDetails from '../core/continuous-tail-details.js';
+import { type Direction, DIRECTION, isString, forceDirection, objectIncludes } from '../core/utils.js';
+import { type TailDetails } from '../core/tail-details.js';
+import IMask from '../core/holder.js';
 
 
 export
