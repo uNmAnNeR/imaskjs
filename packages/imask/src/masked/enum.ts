@@ -1,10 +1,10 @@
-import MaskedPattern, { MaskedPatternState, type MaskedPatternOptions } from './pattern';
-import { AppendFlags } from './base';
-import IMask from '../core/holder';
-import ChangeDetails from '../core/change-details';
-import { DIRECTION } from '../core/utils';
-import { TailDetails } from '../core/tail-details';
-import ContinuousTailDetails from '../core/continuous-tail-details';
+import MaskedPattern, { MaskedPatternState, type MaskedPatternOptions } from './pattern.js';
+import { AppendFlags } from './base.js';
+import IMask from '../core/holder.js';
+import ChangeDetails from '../core/change-details.js';
+import { DIRECTION } from '../core/utils.js';
+import { TailDetails } from '../core/tail-details.js';
+import ContinuousTailDetails from '../core/continuous-tail-details.js';
 
 
 export

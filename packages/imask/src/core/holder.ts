@@ -1,28 +1,28 @@
-import type { default as _InputMask, InputMaskElement as _InputMaskElement } from '../controls/input';
-import type { default as _Masked } from '../masked/base';
-import type { default as _MaskedPattern } from '../masked/pattern';
-import type { default as _RepeatBlock } from '../masked/repeat';
-import type { default as _MaskedDate } from '../masked/date';
-import type { default as _MaskedDynamic } from '../masked/dynamic';
-import type { default as _MaskedEnum } from '../masked/enum';
-import type { default as _MaskedRange } from '../masked/range';
-import type { default as _MaskedNumber } from '../masked/number';
-import type { default as _MaskedFunction } from '../masked/function';
-import type { default as _MaskedRegExp } from '../masked/regexp';
+import type { default as _InputMask, InputMaskElement as _InputMaskElement } from '../controls/input.js';
+import type { default as _Masked } from '../masked/base.js';
+import type { default as _MaskedPattern } from '../masked/pattern.js';
+import type { default as _RepeatBlock } from '../masked/repeat.js';
+import type { default as _MaskedDate } from '../masked/date.js';
+import type { default as _MaskedDynamic } from '../masked/dynamic.js';
+import type { default as _MaskedEnum } from '../masked/enum.js';
+import type { default as _MaskedRange } from '../masked/range.js';
+import type { default as _MaskedNumber } from '../masked/number.js';
+import type { default as _MaskedFunction } from '../masked/function.js';
+import type { default as _MaskedRegExp } from '../masked/regexp.js';
 import type {
   default as _createMask,
   FactoryArg,
-} from '../masked/factory';
-import type { default as _ChangeDetails } from './change-details';
+} from '../masked/factory.js';
+import type { default as _ChangeDetails } from './change-details.js';
 
-import type { default as _MaskElement } from '../controls/mask-element';
-import type { default as _HTMLMaskElement } from '../controls/html-mask-element';
-import type { default as _HTMLContenteditableMaskElement } from '../controls/html-contenteditable-mask-element';
+import type { default as _MaskElement } from '../controls/mask-element.js';
+import type { default as _HTMLMaskElement } from '../controls/html-mask-element.js';
+import type { default as _HTMLContenteditableMaskElement } from '../controls/html-contenteditable-mask-element.js';
 import type {
   createPipe as _createPipe,
   pipe as _pipe,
   PIPE_TYPE as _PIPE_TYPE
-} from '../masked/pipe';
+} from '../masked/pipe.js';
 
 
 /** Applies mask on element */

@@ -1,9 +1,9 @@
-import ChangeDetails from '../../core/change-details';
-import { DIRECTION, type Direction, isString } from '../../core/utils';
-import { type TailDetails } from '../../core/tail-details';
-import ContinuousTailDetails from '../../core/continuous-tail-details';
-import { type ExtractFlags, type AppendFlags, type MaskedState } from '../base';
-import type PatternBlock from './block';
+import ChangeDetails from '../../core/change-details.js';
+import { DIRECTION, type Direction, isString } from '../../core/utils.js';
+import { type TailDetails } from '../../core/tail-details.js';
+import ContinuousTailDetails from '../../core/continuous-tail-details.js';
+import { type ExtractFlags, type AppendFlags, type MaskedState } from '../base.js';
+import type PatternBlock from './block.js';
 
 
 export

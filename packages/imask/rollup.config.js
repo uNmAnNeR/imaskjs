@@ -3,12 +3,22 @@ import terser from '@rollup/plugin-terser';
 import { nodeResolve } from '@rollup/plugin-node-resolve';
 import commonjs from '@rollup/plugin-commonjs';
 import multi from 'rollup-plugin-multi-input';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 
 
 const input = ['src/**'];
 const extensions = ['.js', '.ts'];
 
 const commonPlugins = [
+  {
+    name: 'resolve-typescript-js-imports',
+    resolveId (source, importer) {
+      if (!importer || !source.startsWith('.') || !source.endsWith('.js')) return null;
+      const candidate = path.resolve(path.dirname(importer), `${source.slice(0, -3)}.ts`);
+      return existsSync(candidate) ? candidate : null;
+    },
+  },
   nodeResolve({ extensions }),
   commonjs(),
   babel({

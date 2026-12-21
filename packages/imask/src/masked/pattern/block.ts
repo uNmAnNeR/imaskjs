@@ -1,7 +1,7 @@
-import type ChangeDetails from '../../core/change-details';
-import { type TailDetails } from '../../core/tail-details';
-import { type ExtractFlags, type AppendFlags, type MaskedState } from '../base';
-import { type Direction } from '../../core/utils';
+import type ChangeDetails from '../../core/change-details.js';
+import { type TailDetails } from '../../core/tail-details.js';
+import { type ExtractFlags, type AppendFlags, type MaskedState } from '../base.js';
+import { type Direction } from '../../core/utils.js';
 
 
 /** Subset of {@link Masked} attributes used with pattern */

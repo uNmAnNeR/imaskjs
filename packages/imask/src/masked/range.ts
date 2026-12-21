@@ -1,7 +1,7 @@
-import ChangeDetails from '../core/change-details';
-import IMask from '../core/holder';
-import { type AppendFlags } from './base';
-import MaskedPattern, { MaskedPatternState, type MaskedPatternOptions } from './pattern';
+import ChangeDetails from '../core/change-details.js';
+import IMask from '../core/holder.js';
+import { type AppendFlags } from './base.js';
+import MaskedPattern, { MaskedPatternState, type MaskedPatternOptions } from './pattern.js';
 
 
 type MaskedRangePatternOptions = MaskedPatternOptions &

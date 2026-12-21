@@ -68,7 +68,8 @@
     "watch": "rollup -c -w",
     "lint": "eslint src",
     "prebuild": "npm run lint -- --quiet && rimraf --glob \"{dist,esm}\"",
-    "build": "tsc --emitDeclarationOnly && rollup -c",
+    "build": "tsc --emitDeclarationOnly && rollup -c && npm run test:types:node16",
+    "test:types:node16": "tsc --project test-node16/tsconfig.json",
     "coverage": "c8 report --reporter=lcov"
   },
   "keywords": [

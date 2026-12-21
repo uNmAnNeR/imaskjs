@@ -1,10 +1,10 @@
-import { objectIncludes } from '../core/utils';
-import ChangeDetails from '../core/change-details';
-import createMask, { type FactoryArg, type ExtendFactoryArgOptions, type NormalizedOpts, normalizeOpts } from './factory';
-import Masked, { type AppendFlags, type MaskedState, type MaskedOptions, type ExtractFlags } from './base';
-import { DIRECTION, type Direction } from '../core/utils';
-import { type TailDetails } from '../core/tail-details';
-import IMask from '../core/holder';
+import { objectIncludes } from '../core/utils.js';
+import ChangeDetails from '../core/change-details.js';
+import createMask, { type FactoryArg, type ExtendFactoryArgOptions, type NormalizedOpts, normalizeOpts } from './factory.js';
+import Masked, { type AppendFlags, type MaskedState, type MaskedOptions, type ExtractFlags } from './base.js';
+import { DIRECTION, type Direction } from '../core/utils.js';
+import { type TailDetails } from '../core/tail-details.js';
+import IMask from '../core/holder.js';
 
 
 type MaskedDynamicNoRefState = MaskedState & {

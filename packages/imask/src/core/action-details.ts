@@ -1,4 +1,4 @@
-import { type Direction, type Selection, DIRECTION } from './utils';
+import { type Direction, type Selection, DIRECTION } from './utils.js';
 
 export
 type ActionDetailsOptions = Pick<ActionDetails,

@@ -1,12 +1,12 @@
-import { DIRECTION, type Selection } from '../core/utils';
-import ActionDetails from '../core/action-details';
-import createMask, { type UpdateOpts, maskedClass, type FactoryArg, type FactoryReturnMasked } from '../masked/factory';
-import Masked from '../masked/base';
-import MaskElement from './mask-element';
-import HTMLInputMaskElement, { type InputElement } from './html-input-mask-element';
-import HTMLContenteditableMaskElement from './html-contenteditable-mask-element';
-import IMask from '../core/holder';
-import InputHistory, { type InputHistoryState } from './input-history';
+import { DIRECTION, type Selection } from '../core/utils.js';
+import ActionDetails from '../core/action-details.js';
+import createMask, { type UpdateOpts, maskedClass, type FactoryArg, type FactoryReturnMasked } from '../masked/factory.js';
+import Masked from '../masked/base.js';
+import MaskElement from './mask-element.js';
+import HTMLInputMaskElement, { type InputElement } from './html-input-mask-element.js';
+import HTMLContenteditableMaskElement from './html-contenteditable-mask-element.js';
+import IMask from '../core/holder.js';
+import InputHistory, { type InputHistoryState } from './input-history.js';
 
 
 export

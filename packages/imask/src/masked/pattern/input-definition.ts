@@ -1,11 +1,11 @@
-import createMask, { type FactoryArg, type FactoryOpts, type FactoryReturnMasked } from '../factory';
-import type Masked from '../base';
-import type MaskedPattern from '../pattern';
-import { type TailDetails } from '../../core/tail-details';
-import { type ExtractFlags, type AppendFlags, type MaskedState } from '../base';
-import ChangeDetails from '../../core/change-details';
-import { DIRECTION, type Direction } from '../../core/utils';
-import type PatternBlock from './block';
+import createMask, { type FactoryArg, type FactoryOpts, type FactoryReturnMasked } from '../factory.js';
+import type Masked from '../base.js';
+import type MaskedPattern from '../pattern.js';
+import { type TailDetails } from '../../core/tail-details.js';
+import { type ExtractFlags, type AppendFlags, type MaskedState } from '../base.js';
+import ChangeDetails from '../../core/change-details.js';
+import { DIRECTION, type Direction } from '../../core/utils.js';
+import type PatternBlock from './block.js';
 
 
 export

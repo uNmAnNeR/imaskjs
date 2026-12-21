@@ -1,5 +1,5 @@
-import MaskElement, { EventHandlers } from './mask-element';
-import IMask from '../core/holder';
+import MaskElement, { EventHandlers } from './mask-element.js';
+import IMask from '../core/holder.js';
 
 
 const KEY_Z = 90;
