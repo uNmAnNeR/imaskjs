@@ -116,6 +116,46 @@ describe('MaskedNumber', function () {
     assert.strictEqual(masked.value, '99');
   });
 
+  describe('with a zero upper bound', function () {
+    beforeEach(function () {
+      masked.updateOptions({ min: -999, max: 0, normalizeZeros: true, padFractionalZeros: false });
+    });
+
+    it('should not add a minus sign to zero', function () {
+      const details = masked.splice(0, 0, '0', DIRECTION.NONE, { input: true, raw: true });
+      assert.strictEqual(masked.value, '0');
+      assert.strictEqual(details.offset, 1);
+      masked.doCommit();
+      assert.strictEqual(masked.typedValue, 0);
+      assert.strictEqual(masked.unmaskedValue, '0');
+    });
+
+    it('should add the sign when a fraction becomes nonzero', function () {
+      masked.splice(0, 0, '0,0', DIRECTION.NONE, { input: true, raw: true });
+      assert.strictEqual(masked.value, '0,0');
+      const details = masked.splice(3, 0, '5', DIRECTION.NONE, { input: true, raw: true });
+      assert.strictEqual(masked.value, '-0,05');
+      assert.strictEqual(masked.typedValue, -0.05);
+      assert.strictEqual(details.offset, 2);
+    });
+
+    it('should remove the sign when deleting back to zero', function () {
+      masked.value = '-0,05';
+      const details = masked.splice(4, 1, '', DIRECTION.LEFT);
+      assert.strictEqual(masked.value, '0,0');
+      assert.strictEqual(details.offset, -1);
+      masked.doCommit();
+      assert.strictEqual(masked.value, '0');
+    });
+
+    it('should still apply the sign and lower bound to integers', function () {
+      masked.typedValue = 0;
+      assert.strictEqual(masked.value, '0');
+      masked.value = '1234';
+      assert.strictEqual(masked.value, '-123');
+    });
+  });
+
   describe('#autofix', function () {
     const max = 200;
     const min = -10;

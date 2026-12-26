@@ -129,7 +129,7 @@ class MaskedNumber extends Masked<number> {
     ), flags);
     if (ch && !prepCh) details.skip = true;
 
-    if (prepCh && !this.allowPositive && !this.value && prepCh !== '-') details.aggregate(this._appendChar('-'));
+    if (prepCh && !this.allowPositive && this.max !== 0 && !this.value && prepCh !== '-') details.aggregate(this._appendChar('-'));
 
     return [prepCh, details];
   }
@@ -169,6 +169,10 @@ class MaskedNumber extends Masked<number> {
 
     this._value += ch;
 
+    // At max=0, keep leading zeros unsigned until a nonzero digit needs the sign.
+    const addSign = this.max === 0 && this.allowNegative && this.number > 0;
+    if (addSign) this._value = '-' + this._value;
+
     const num = this.number;
     let accepted = !isNaN(num);
     let skip = false;
@@ -195,7 +199,8 @@ class MaskedNumber extends Masked<number> {
       appendDetails = new ChangeDetails();
     } else {
       appendDetails = new ChangeDetails({
-        inserted: this._value.slice(oldValue.length),
+        inserted: this._value.slice(oldValue.length + Number(addSign)),
+        tailShift: Number(addSign),
         rawInserted: skip ? '' : ch,
         skip,
       });
@@ -240,9 +245,11 @@ class MaskedNumber extends Masked<number> {
     const prevBeforeTailSeparatorsCount = this._separatorsCount(valueBeforePos.length);
     this._value = this._insertThousandsSeparators(this._removeThousandsSeparators(valueBeforePos + valueAfterPos));
     const beforeTailSeparatorsCount = this._separatorsCountFromSlice(valueBeforePos);
+    const removeSign = this.max === 0 && this._value.startsWith('-') && this._value.length > 1 && this.number === 0;
+    if (removeSign) this._value = this._value.slice(1);
 
     return new ChangeDetails({
-      tailShift: (beforeTailSeparatorsCount - prevBeforeTailSeparatorsCount) * this.thousandsSeparator.length,
+      tailShift: (beforeTailSeparatorsCount - prevBeforeTailSeparatorsCount) * this.thousandsSeparator.length - Number(removeSign),
     });
   }
 
